@@ -53,15 +53,33 @@
             </div>
 
             <script>
-                var myConatct = {
-                    name:"Riya Sharma"
-                    phone:"98765-43210"
+
+                var myContact = {
+                    name:"Riya Sharma",
+                    phone:"98765-43210",
                     school:"Sunrise Academy", 
                     city:"Mumbai"
                 };
 
-                var nameEl=document.getElementById("name")
-                 var nameEl = document.getElementById("name")
+                var nameEl=document.getElementById("name");
+                var phoneEl = document.getElementById("phone");
+                nameEl textContent = myContact.name;
+                phoneEl textContent = myContact.phone;
+
+                var schoolEl = document.getElementById("school");
+                var cityEl = document.getElementById("city");
+                nameEl textContent = myContact[school];
+                phoneEl textContent = myContact[city];
+
+                var codeEl = document.getElementById("code display")
+                codeEl textContent = 
+                'var myConatct = {/n +
+                ' name : "' + myConatct.name + ' ",/n'+
+                ' phone : "' + myConatct.name + ' ",/n' +
+                ' school : "' + myConatct[school] + ' ",/n' +
+                ' city : "' + myConatct[city] + ' ",/n' +
+                '};';
+                 
             </script>
        
 </body>
