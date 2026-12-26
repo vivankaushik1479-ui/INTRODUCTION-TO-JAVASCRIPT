@@ -71,13 +71,13 @@
                 schoolEl.textContent = myContact["school"];
                 cityEl.textContent = myContact["city"];
 
-                var codeEl = document.getElementById("code display");
+                var codeEl = document.getElementById("codeDisplay");
                 codeEl.textContent = 
-                'var myContact = {/n'+
+                'var myContact = {\n'+
                 ' name : "' + myContact.name + ' ",\n'+
                 ' phone : "' + myContact.phone + ' ",\n' +
-                ' school : "' + myContact[school] + ' ",\n' +
-                ' city : "' + myContact[city] + ' ",\n' +
+                ' school : "' + myContact["school"] + ' ",\n' +
+                ' city : "' + myContact["city"] + ' ",\n' +
                 '};';
                  
             </script>
