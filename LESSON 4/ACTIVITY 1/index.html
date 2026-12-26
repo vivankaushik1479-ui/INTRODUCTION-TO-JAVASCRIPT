@@ -20,7 +20,7 @@
             Introduction to Objects in Javascript-Grade 4-6
         </p>
 
-        <div class="card-shadow-sm mb-3" style="max-width: 400px;">
+        <div class="card shadow-sm mb-3" style="max-width: 400px;">
             <div class="card-body">
                 <h5 class="card-title" style="color: #FF5A43;">Contact Details</h5>
                 <ul class="list-group list-group-flush">
@@ -44,7 +44,7 @@
             </div>
         </div>
     
-        <div class="card-shadow-sm" style="max-width: 400px ;">
+        <div class="card shadow-sm" style="max-width: 400px ;">
             <div class="card-body">
                 <h6 style="color: #FF5A43;">Javascript Object Used</h6>
                 <pre id="codeDisplay"
@@ -63,21 +63,21 @@
 
                 var nameEl=document.getElementById("name");
                 var phoneEl = document.getElementById("phone");
-                nameEl textContent = myContact.name;
-                phoneEl textContent = myContact.phone;
+                nameEl.textContent = myContact.name;
+                phoneEl.textContent = myContact.phone;
 
                 var schoolEl = document.getElementById("school");
                 var cityEl = document.getElementById("city");
-                nameEl textContent = myContact[school];
-                phoneEl textContent = myContact[city];
+                schoolEl.textContent = myContact["school"];
+                cityEl.textContent = myContact["city"];
 
-                var codeEl = document.getElementById("code display")
-                codeEl textContent = 
-                'var myConatct = {/n +
-                ' name : "' + myConatct.name + ' ",/n'+
-                ' phone : "' + myConatct.name + ' ",/n' +
-                ' school : "' + myConatct[school] + ' ",/n' +
-                ' city : "' + myConatct[city] + ' ",/n' +
+                var codeEl = document.getElementById("code display");
+                codeEl.textContent = 
+                'var myContact = {/n'+
+                ' name : "' + myContact.name + ' ",\n'+
+                ' phone : "' + myContact.phone + ' ",\n' +
+                ' school : "' + myContact[school] + ' ",\n' +
+                ' city : "' + myContact[city] + ' ",\n' +
                 '};';
                  
             </script>
